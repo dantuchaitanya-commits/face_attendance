@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Face Recognition Attendance System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 12px 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-right: 10px;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #2980b9;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Face Recognition Attendance System</h1>
+    <p>AI & Machine Learning Based Attendance</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📌 Project Description</h2>
+        <p>
+            This system uses Computer Vision and Machine Learning to automatically
+            recognize faces and mark attendance in real time. It eliminates manual
+            attendance and reduces proxy issues.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>⚙️ System Functions</h2>
+        <p>Click the buttons below to perform actions:</p>
+        <button onclick="alert('Run capture_faces.py from terminal')">
+            Capture Face Dataset
+        </button>
+        <button onclick="alert('Run train_model.py from terminal')">
+            Train Model
+        </button>
+        <button onclick="alert('Run attendance.py from terminal')">
+            Start Attendance
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>📊 Attendance Output</h2>
+        <p>
+            Attendance is saved automatically in a CSV file.
+        </p>
+        <a href="attendance.csv" download>
+            Download Attendance File
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>🧠 Technologies Used</h2>
+        <ul>
+            <li>Python</li>
+            <li>OpenCV</li>
+            <li>LBPH Face Recognition</li>
+            <li>HTML & CSS</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>AI & ML Mini Project | Face Recognition Attendance</p>
+</footer>
+
+</body>
+</html>
